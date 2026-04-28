@@ -1,0 +1,1 @@
+{"manifestVersion":1,"appID":"cli_your_public_app_id","appType":"docs-addon","blockTypeID":"blk_your_public_block_type_id","projectName":"lark-orgchart-addon-template","contributes":{"addPanel":{"initialHeight":560,"view":"index.html"}}}
